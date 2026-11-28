@@ -58,13 +58,15 @@ function TIC()
  -- if held(3) then px=px+step end
  -- if held(0) then py=py-step end
  -- if held(1) then py=py+step end
- -- if tap(4) and touch(lx) then lamp=1 end
 
  dx=lx-px
  if dx<0 then dx=-dx end
  dy=ly-py
  if dy<0 then dy=-dy end
  near=dx<22 and dy<30
+ -- if tap(4) then
+ --  if near then lit=true else miss=true end
+ -- end
  local far=dx+dy
  if far>64 then far=64 end
  rect(8,8,64,4,14)
