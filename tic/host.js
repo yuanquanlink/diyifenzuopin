@@ -191,11 +191,8 @@ function codeText(cart) {
 function freshenCart(existing, fresh) {
   var code = codeText(existing);
   if (/\bbtn\s*\(/.test(code) || /\bbtnp\s*\(/.test(code)) return null;
-  var stale = /cls\s*\(\s*flash\s+and\s+1/.test(code)
-    || (/px=px-1/.test(code) && code.indexOf("step=3") < 0)
-    || /lamp\s*=/.test(code)
-    || /touch\(/.test(code);
-  return stale ? fresh : null;
+  if (code.indexOf("key(58)") < 0) return fresh;
+  return null;
 }
 
 Module.onFsFlush = function () {
