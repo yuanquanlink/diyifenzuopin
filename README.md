@@ -1,4 +1,16 @@
-# 第一份作品 (diyifenzuopin)
+<div align="center">
+
+# 第一份作品 · CRT 卡带篇
+
+[![Play Live](https://img.shields.io/badge/▶%20Play%20Live-GitHub%20Pages-e11d48?style=for-the-badge)](https://yuanquanlink.github.io/diyifenzuopin/)
+[![Stars](https://img.shields.io/github/stars/yuanquanlink/diyifenzuopin?style=for-the-badge&color=f59e0b)](https://github.com/yuanquanlink/diyifenzuopin/stargazers)
+[![License: MIT](https://img.shields.io/badge/License-MIT-22c55e?style=for-the-badge)](LICENSE)
+
+> 一个可直接在线游玩的复古 CRT 桌面与卡带主题浏览器互动叙事作品。「陈可把灯关了。风扇还在转，比他的呼吸响。」
+
+</div>
+
+---
 
 > 「陈可把灯关了。风扇还在转，比他的呼吸响。」
 
